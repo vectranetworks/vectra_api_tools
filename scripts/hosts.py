@@ -16,7 +16,7 @@ def main():
 
     # Host score subparser
     parser_score = subparsers.add_parser(
-        "score", help="retrieve hosts base on threat/certainty score"
+        "score", help="retrieve hosts based on threat/certainty score"
     )
     parser_score = commonArgs(parser_score)
     parser_score.add_argument(
@@ -38,7 +38,7 @@ def main():
 
     # Host tags subparser
     parser_tags = subparsers.add_parser(
-        "tags", help="retrieve hosts base on threat/certainty score"
+        "tags", help="retrieve hosts based on tags"
     )
     parser_tags = commonArgs(parser_tags)
     parser_tags.add_argument(
@@ -47,7 +47,7 @@ def main():
 
     # Advanced query
     parser_adv = subparsers.add_parser(
-        "advance", help="retrieve hosts base on threat/certainty score"
+        "advance", help="retrieve hosts based on several criteria"
     )
     parser_adv = commonArgs(parser_adv)
     parser_adv.add_argument(
